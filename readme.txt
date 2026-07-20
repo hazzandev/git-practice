@@ -1,3 +1,3 @@
-"My first Git project" 
+"My first Git project - edited on MAIN"
 "Learning Git step by step" 
 "This is a test feature" 
